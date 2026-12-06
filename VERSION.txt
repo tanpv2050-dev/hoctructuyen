@@ -1,0 +1,4 @@
+DIGITAL LEARNING ECOSYSTEM V2.1 MULTI-GRADE
+Build date: 2026-12-06
+Includes: Bài 12 Tin học 11 + Bài 11 Tin học 12 legacy module
+Backend schema: grade/courseId/lessonId scoped

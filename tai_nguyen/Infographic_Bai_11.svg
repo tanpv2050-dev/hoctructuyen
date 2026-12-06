@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2200" viewBox="0 0 1600 2200">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#142444"/><stop offset="1" stop-color="#1e5b82"/></linearGradient><linearGradient id="cyan" x1="0" x2="1"><stop stop-color="#00a3da"/><stop offset="1" stop-color="#40cdda"/></linearGradient></defs>
+<rect width="1600" height="2200" fill="#f4f8fb"/><rect x="0" y="0" width="1600" height="520" fill="url(#bg)"/>
+<text x="110" y="115" fill="#ffc340" font-family="Arial" font-size="34" font-weight="bold" letter-spacing="8">TIN HỌC 12 · BÀI 11</text>
+<text x="110" y="230" fill="white" font-family="Arial" font-size="74" font-weight="bold">MEDIA ON THE WEB</text>
+<text x="110" y="315" fill="#bdeefa" font-family="Arial" font-size="42">Chèn đa phương tiện &amp; khung nội tuyến</text>
+<text x="110" y="415" fill="#d5e5f2" font-family="Arial" font-size="28">Từ một trang HTML đến trải nghiệm web tương tác</text>
+<g font-family="Arial">
+<rect x="100" y="600" width="650" height="310" rx="28" fill="white"/><rect x="850" y="600" width="650" height="310" rx="28" fill="white"/>
+<text x="150" y="680" fill="#00a3da" font-size="34" font-weight="bold">01 · IMAGE</text><text x="150" y="755" fill="#142444" font-size="32" font-weight="bold">Ảnh trực quan</text><text x="150" y="815" fill="#52657a" font-size="24">img · src · alt · width · height</text><text x="150" y="865" fill="#52657a" font-size="22">PNG / JPG / GIF / WebP</text>
+<text x="900" y="680" fill="#e14d83" font-size="34" font-weight="bold">02 · VIDEO</text><text x="900" y="755" fill="#142444" font-size="32" font-weight="bold">Chuyển động</text><text x="900" y="815" fill="#52657a" font-size="24">video · source · controls</text><text x="900" y="865" fill="#52657a" font-size="22">poster · autoplay · muted</text>
+<rect x="100" y="960" width="650" height="310" rx="28" fill="white"/><rect x="850" y="960" width="650" height="310" rx="28" fill="white"/>
+<text x="150" y="1040" fill="#1ca678" font-size="34" font-weight="bold">03 · AUDIO</text><text x="150" y="1115" fill="#142444" font-size="32" font-weight="bold">Âm thanh</text><text x="150" y="1175" fill="#52657a" font-size="24">audio · source · controls</text><text x="150" y="1225" fill="#52657a" font-size="22">Để người dùng chủ động phát</text>
+<text x="900" y="1040" fill="#805ad5" font-size="34" font-weight="bold">04 · IFRAME</text><text x="900" y="1115" fill="#142444" font-size="32" font-weight="bold">Khung nội tuyến</text><text x="900" y="1175" fill="#52657a" font-size="24">iframe · src · width · height</text><text x="900" y="1225" fill="#52657a" font-size="22">name ↔ target</text>
+<rect x="100" y="1330" width="1400" height="360" rx="28" fill="#e7f5fa"/>
+<text x="160" y="1415" fill="#087fa9" font-size="34" font-weight="bold">QUY TRÌNH THIẾT KẾ</text>
+<g fill="#142444" font-size="27" font-weight="bold"><text x="160" y="1510">01  Chọn tài nguyên</text><text x="510" y="1510">02  Viết HTML</text><text x="820" y="1510">03  Preview &amp; sửa lỗi</text><text x="1190" y="1510">04  Xuất bản</text></g>
+<path d="M390 1500 H465 M700 1500 H775 M1090 1500 H1150" stroke="#00a3da" stroke-width="8" stroke-linecap="round"/>
+<text x="160" y="1590" fill="#52657a" font-size="23">Kiểm tra hiển thị, đường dẫn, bản quyền và khả năng tiếp cận.</text>
+<rect x="100" y="1750" width="1400" height="300" rx="28" fill="#142444"/>
+<text x="160" y="1835" fill="#ffc340" font-size="34" font-weight="bold">TRÁCH NHIỆM SỐ</text>
+<text x="160" y="1910" fill="white" font-size="27">✓ Kiểm tra nguồn &amp; giấy phép</text><text x="650" y="1910" fill="white" font-size="27">✓ Ghi công phù hợp</text>
+<text x="160" y="1975" fill="white" font-size="27">✓ Kiểm chứng nội dung AI</text><text x="650" y="1975" fill="white" font-size="27">✓ Bảo vệ dữ liệu cá nhân</text>
+<text x="110" y="2130" fill="#52657a" font-size="22">MEDIA LAB · TIN HỌC 12 · HỌC QUA THIẾT KẾ</text>
+</g></svg>
